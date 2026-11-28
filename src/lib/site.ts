@@ -45,3 +45,9 @@ export const contentReviewedOn = "2026-11-21";
 
 export const START = "/start-framing";
 export const phoneDisplay = business.phone;
+
+/**
+ * Warm-lead pages staff text to visitors (and the counter QR code). They show only the logo,
+ * the page copy and one form: Nav, Footer and the sticky Start framing bar render nothing here.
+ */
+export const BARE_PATHS = ["/framing-info"];

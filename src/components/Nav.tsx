@@ -2,7 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { START } from "@/lib/site";
+import { BARE_PATHS, START } from "@/lib/site";
 const links = [
   { href: "/services", label: "What we frame" },
   { href: "/guides", label: "Guides" },
@@ -12,6 +12,8 @@ const links = [
 export default function Nav() {
   const [open, setOpen] = useState(false);
   const path = usePathname();
+  // Warm-lead pages carry their own logo and no menu.
+  if (BARE_PATHS.includes(path)) return null;
   return (
     <>
       <a href="#main-content" className="skip-link">
